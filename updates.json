@@ -28,6 +28,15 @@
       ],
       "min_os": "windows-10",
       "page": "https://www.blakmarigold.com/store/p/blak-marigold-pro-comp"
+    },
+    "pro-g-stage": {
+      "name": "Blak Marigold Pro G Stage",
+      "version": "0.2.0",
+      "url": "https://github.com/iamMichaelSmith/blakmarigold-updates/releases/download/pro-g-stage-0.2.0/ProGStage-Setup-0.2.0-Windows-x64.exe",
+      "sha256": "2f273b2ddd62aee9ac54b4182fca7a943d2f8004f04927415007cdea451fed7c",
+      "notes": "Pro G Stage v3 faceplate and Balance v2.",
+      "min_os": "windows-10",
+      "page": "https://www.blakmarigold.com/store/p/blak-marigold-pro-g-stage"
     }
   }
 }
