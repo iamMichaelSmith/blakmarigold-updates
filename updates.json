@@ -40,12 +40,16 @@
     },
     "pro-g-stage": {
       "name": "Blak Marigold Pro G Stage",
-      "version": "0.2.0",
-      "url": "https://github.com/iamMichaelSmith/blakmarigold-updates/releases/download/pro-g-stage-0.2.0/ProGStage-Setup-0.2.0-Windows-x64.exe",
-      "sha256": "2f273b2ddd62aee9ac54b4182fca7a943d2f8004f04927415007cdea451fed7c",
-      "notes": "Pro G Stage v3 faceplate and Balance v2.",
+      "version": "0.2.1",
+      "url": "https://github.com/iamMichaelSmith/blakmarigold-updates/releases/download/pro-g-stage-0.2.1/ProGStage-Setup-0.2.1-Windows-x64.exe",
+      "sha256": "e172daf0cd352763685b1eeb34ff34aff497bdb066e794b7f7e170d48350ed77",
+      "notes": "Joins the shared Blak Marigold Updater; Update all Blak Marigold plugins button.",
       "min_os": "windows-10",
-      "page": "https://www.blakmarigold.com/store/p/blak-marigold-pro-g-stage"
+      "page": "https://www.blakmarigold.com/store/p/blak-marigold-pro-g-stage",
+      "app_id": "0CE6A686-0355-46F9-958D-B96B959A4C88",
+      "bundle": "Blak Marigold Pro G Stage.vst3",
+      "vst3dir_value": "Inno Setup CodeFile: VST3 Folder",
+      "setup_mutex": "BlakMarigoldProGStageSetup"
     }
   }
 }
