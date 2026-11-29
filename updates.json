@@ -25,18 +25,20 @@
     },
     "pro-comp": {
       "name": "Blak Marigold Pro Comp",
-      "version": "0.2.6",
-      "url": "https://github.com/iamMichaelSmith/blakmarigold-updates/releases/download/pro-comp-0.2.6/ProComp-Setup-0.2.6-Windows-x64.exe",
-      "sha256": "77b4bdb284b733c744abc5fa7545108929146f99e612038fae4b25d5337cecba",
+      "version": "0.2.7",
+      "url": "https://github.com/iamMichaelSmith/blakmarigold-updates/releases/download/pro-comp-0.2.7/ProComp-Setup-0.2.7-Windows-x64.exe",
+      "sha256": "b652fc2858a6429ae4c5348eb48bf76729b7b4618eb30436db7c520a5eab5e19",
       "notes": [
-        "Attack now goes down to 0.1 ms",
-        "New PRESETS menu with 13 factory starting points",
-        "Setup lets you choose the VST3 folder",
-        "Update now shows Close your DAW first, and only the second click downloads",
-        "Attack automation recorded in 0.2.5 plays back a little faster at the low end"
+        "One button updates every Blak Marigold plug-in you have installed",
+        "Keep working: the updater waits until you close your DAW, then installs everything silently in one go",
+        "If the updater is missing, Update still uses the previous Close your DAW first download"
       ],
       "min_os": "windows-10",
-      "page": "https://www.blakmarigold.com/store/p/blak-marigold-pro-comp"
+      "page": "https://www.blakmarigold.com/store/p/blak-marigold-pro-comp",
+      "app_id": "8345AA6F-0B32-4475-A524-FA260AE257F5",
+      "bundle": "Blak Marigold Pro Comp.vst3",
+      "vst3dir_value": "Inno Setup CodeFile: VST3 Folder",
+      "setup_mutex": "BlakMarigoldProCompSetup"
     },
     "pro-g-stage": {
       "name": "Blak Marigold Pro G Stage",
