@@ -1,18 +1,27 @@
 {
   "format": 1,
+  "updater": {
+    "version": "1.0.0",
+    "url": "https://github.com/iamMichaelSmith/blakmarigold-updates/releases/download/pro-eq-0.17.0/BlakMarigoldUpdater.exe",
+    "sha256": "24a179ba0067ce752045b7a6e243eee03c52c431f8b6bc361c376fd6a61b930d"
+  },
   "products": {
     "pro-eq": {
       "name": "Blak Marigold Pro EQ",
-      "version": "0.16.4",
-      "url": "https://github.com/iamMichaelSmith/blakmarigold-updates/releases/download/pro-eq-0.16.4/ProEQ-Setup-0.16.4-Windows-x64.exe",
-      "sha256": "d9d22e8550e32171f1e1fdb657bb4102c47e16b053b5180298ac5e9daafb8ff8",
+      "version": "0.17.0",
+      "url": "https://github.com/iamMichaelSmith/blakmarigold-updates/releases/download/pro-eq-0.17.0/ProEQ-Setup-0.17.0-Windows-x64.exe",
+      "sha256": "171265b18475482792931b539a701b9fb608f9fe79d2938fe219b602cc7efc94",
       "notes": [
-        "Fixed preset menu getting stuck after the first preset pick",
-        "Q now shapes High Shelf and Low Shelf slope and resonance",
-        "Setup lets you choose a custom VST3 folder and remembers it for updates"
+        "One button updates every Blak Marigold plug-in you have installed",
+        "Keep working: the updater waits until you close your DAW, then installs everything silently in one go",
+        "Each download is checked, and you get one summary at the end"
       ],
       "min_os": "windows-10",
-      "page": "https://www.blakmarigold.com/store/p/blak-marigold-pro-eq"
+      "page": "https://www.blakmarigold.com/store/p/blak-marigold-pro-eq",
+      "app_id": "6D4AA1CC-6314-4D51-849E-372882D05D7D",
+      "bundle": "Priority EQ.vst3",
+      "vst3dir_value": "Inno Setup CodeFile: VST3Dir",
+      "setup_mutex": "BlakMarigoldProEQSetup"
     },
     "pro-comp": {
       "name": "Blak Marigold Pro Comp",
