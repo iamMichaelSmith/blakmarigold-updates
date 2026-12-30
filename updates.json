@@ -26,13 +26,14 @@
     },
     "pro-comp": {
       "name": "Blak Marigold Pro Comp",
-      "version": "0.2.7",
-      "url": "https://github.com/iamMichaelSmith/blakmarigold-updates/releases/download/pro-comp-0.2.7/ProComp-Setup-0.2.7-Windows-x64.exe",
-      "sha256": "b652fc2858a6429ae4c5348eb48bf76729b7b4618eb30436db7c520a5eab5e19",
+      "version": "0.2.8",
+      "url": "https://github.com/iamMichaelSmith/blakmarigold-updates/releases/download/pro-comp-0.2.8/ProComp-Setup-0.2.8-Windows-x64.exe",
+      "sha256": "35ee377efb56fbea6ddf41c5b8a8782b01c7744987bad0a759504645d3816d3d",
       "notes": [
-        "One button updates every Blak Marigold plug-in you have installed",
-        "Keep working: the updater waits until you close your DAW, then installs everything silently in one go",
-        "If the updater is missing, Update still uses the previous Close your DAW first download"
+        "Clearer faceplate labels and a new switch for Internal, External, and Auto sidechain",
+        "Smoother transitions when changing Tube, Mix, or bypass",
+        "Older sessions saved with sidechain on now reopen in Auto sidechain mode",
+        "Retuned factory presets and a new Neutral preset"
       ],
       "min_os": "windows-10",
       "page": "https://www.blakmarigold.com/store/p/blak-marigold-pro-comp",
