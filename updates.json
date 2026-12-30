@@ -8,13 +8,14 @@
   "products": {
     "pro-eq": {
       "name": "Blak Marigold Pro EQ",
-      "version": "0.17.0",
-      "url": "https://github.com/iamMichaelSmith/blakmarigold-updates/releases/download/pro-eq-0.17.0/ProEQ-Setup-0.17.0-Windows-x64.exe",
-      "sha256": "171265b18475482792931b539a701b9fb608f9fe79d2938fe219b602cc7efc94",
+      "version": "0.17.1",
+      "url": "https://github.com/iamMichaelSmith/blakmarigold-updates/releases/download/pro-eq-0.17.1/ProEQ-Setup-0.17.1-Windows-x64.exe",
+      "sha256": "7aa6711c21b0aeff2b6246c2327272c3edc58d16fc9879213876b0d5f5d1c2d8",
       "notes": [
-        "One button updates every Blak Marigold plug-in you have installed",
-        "Keep working: the updater waits until you close your DAW, then installs everything silently in one go",
-        "Each download is checked, and you get one summary at the end"
+        "New graphite faceplate with champagne gold trim and cleaner knobs",
+        "Side chain now responds to both sides of a stereo key, including on mono tracks",
+        "Partial Stereo Link settings now blend gradually",
+        "Picking a preset turns the EQ on, and Hi Hats and Cymbals, Megaphone, Drum Bus, and Mix Bus Polish were retuned"
       ],
       "min_os": "windows-10",
       "page": "https://www.blakmarigold.com/store/p/blak-marigold-pro-eq",
@@ -42,10 +43,15 @@
     },
     "pro-g-stage": {
       "name": "Blak Marigold Pro G Stage",
-      "version": "0.2.1",
-      "url": "https://github.com/iamMichaelSmith/blakmarigold-updates/releases/download/pro-g-stage-0.2.1/ProGStage-Setup-0.2.1-Windows-x64.exe",
-      "sha256": "e172daf0cd352763685b1eeb34ff34aff497bdb066e794b7f7e170d48350ed77",
-      "notes": "Joins the shared Blak Marigold Updater; Update all Blak Marigold plugins button.",
+      "version": "0.2.2",
+      "url": "https://github.com/iamMichaelSmith/blakmarigold-updates/releases/download/pro-g-stage-0.2.2/ProGStage-Setup-0.2.2-Windows-x64.exe",
+      "sha256": "e3546ba2a9dcc3d7f9aa19dad0e868b12b439d7a3bd930bf782b3cd7ee3fa4d3",
+      "notes": [
+        "New dark graphite faceplate with walnut side panels and champagne gold trim",
+        "More reliable Auto and improved true peak metering",
+        "Six factory presets, and picking one turns bypass off and starts Auto",
+        "Cancel restores the previous Input, and reopening a session does not start Auto"
+      ],
       "min_os": "windows-10",
       "page": "https://www.blakmarigold.com/store/p/blak-marigold-pro-g-stage",
       "app_id": "0CE6A686-0355-46F9-958D-B96B959A4C88",
