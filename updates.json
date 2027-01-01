@@ -8,14 +8,12 @@
   "products": {
     "pro-eq": {
       "name": "Blak Marigold Pro EQ",
-      "version": "0.17.1",
-      "url": "https://github.com/iamMichaelSmith/blakmarigold-updates/releases/download/pro-eq-0.17.1/ProEQ-Setup-0.17.1-Windows-x64.exe",
-      "sha256": "7aa6711c21b0aeff2b6246c2327272c3edc58d16fc9879213876b0d5f5d1c2d8",
+      "version": "0.17.2",
+      "url": "https://github.com/iamMichaelSmith/blakmarigold-updates/releases/download/pro-eq-0.17.2/ProEQ-Setup-0.17.2-Windows-x64.exe",
+      "sha256": "ea15a22a096d542c50119ce8ca595970bcaab1f7635456b492357d2cfb179ec6",
       "notes": [
-        "New graphite faceplate with champagne gold trim and cleaner knobs",
-        "Side chain now responds to both sides of a stereo key, including on mono tracks",
-        "Partial Stereo Link settings now blend gradually",
-        "Picking a preset turns the EQ on, and Hi Hats and Cymbals, Megaphone, Drum Bus, and Mix Bus Polish were retuned"
+        "The original Pro EQ look is back",
+        "All audio fixes from the previous version are kept"
       ],
       "min_os": "windows-10",
       "page": "https://www.blakmarigold.com/store/p/blak-marigold-pro-eq",
@@ -26,14 +24,12 @@
     },
     "pro-comp": {
       "name": "Blak Marigold Pro Comp",
-      "version": "0.2.8",
-      "url": "https://github.com/iamMichaelSmith/blakmarigold-updates/releases/download/pro-comp-0.2.8/ProComp-Setup-0.2.8-Windows-x64.exe",
-      "sha256": "35ee377efb56fbea6ddf41c5b8a8782b01c7744987bad0a759504645d3816d3d",
+      "version": "0.2.9",
+      "url": "https://github.com/iamMichaelSmith/blakmarigold-updates/releases/download/pro-comp-0.2.9/ProComp-Setup-0.2.9-Windows-x64.exe",
+      "sha256": "43261271f9b34132067b1eb31b254b040ba21d188d9a0d1983a1bfb20ea1b4e8",
       "notes": [
-        "Clearer faceplate labels and a new switch for Internal, External, and Auto sidechain",
-        "Smoother transitions when changing Tube, Mix, or bypass",
-        "Older sessions saved with sidechain on now reopen in Auto sidechain mode",
-        "Retuned factory presets and a new Neutral preset"
+        "The original Pro Comp look is back",
+        "All audio fixes from the previous version are kept"
       ],
       "min_os": "windows-10",
       "page": "https://www.blakmarigold.com/store/p/blak-marigold-pro-comp",
@@ -44,14 +40,12 @@
     },
     "pro-g-stage": {
       "name": "Blak Marigold Pro G Stage",
-      "version": "0.2.2",
-      "url": "https://github.com/iamMichaelSmith/blakmarigold-updates/releases/download/pro-g-stage-0.2.2/ProGStage-Setup-0.2.2-Windows-x64.exe",
-      "sha256": "e3546ba2a9dcc3d7f9aa19dad0e868b12b439d7a3bd930bf782b3cd7ee3fa4d3",
+      "version": "0.2.3",
+      "url": "https://github.com/iamMichaelSmith/blakmarigold-updates/releases/download/pro-g-stage-0.2.3/ProGStage-Setup-0.2.3-Windows-x64.exe",
+      "sha256": "dddbd893e97a65c66439bdb279de872e68be6415b60ca1b5f67b62e5a37a1497",
       "notes": [
-        "New dark graphite faceplate with walnut side panels and champagne gold trim",
-        "More reliable Auto and improved true peak metering",
-        "Six factory presets, and picking one turns bypass off and starts Auto",
-        "Cancel restores the previous Input, and reopening a session does not start Auto"
+        "The original Pro G Stage look is back",
+        "All audio fixes from the previous version are kept"
       ],
       "min_os": "windows-10",
       "page": "https://www.blakmarigold.com/store/p/blak-marigold-pro-g-stage",
